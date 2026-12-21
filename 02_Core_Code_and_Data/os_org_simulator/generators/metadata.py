@@ -69,10 +69,11 @@ TEAM_MEMBERS: list[dict] = [
         "contribution_pct": 16,
         "owned_files": ["02_Core_Code_and_Data/os_org_simulator/core/system.py", "02_Core_Code_and_Data/os_org_simulator/main.py", "frontend/src/components/tabs/Tab1Architecture.tsx"],
         "key_symbols": "ComputerSystem, StepReport, step(), _on_memory_read(), _on_memory_write()",
-        "slides": [2, 3],
+        "slides": [1, 2, 3, 10],
         "slide_titles": [
-            "المشكلة والأهداف والارتباط بالفصل الأول",
-            "المعمارية الموحدة وطبقة الربط (core/system.py)",
+            "فكرة المشروع والواجهة الرئيسية (Overview)",
+            "المعمارية الموحدة والناقل الحي (core/system.py)",
+            "النتائج النهائية والمنصة الحية (QR)",
         ],
     },
     {
@@ -87,10 +88,9 @@ TEAM_MEMBERS: list[dict] = [
         "contribution_pct": 14,
         "owned_files": ["02_Core_Code_and_Data/os_org_simulator/core/cpu.py", "frontend/src/components/tabs/Tab2Cpu.tsx"],
         "key_symbols": "CPU, Instruction, PRESET_PROGRAMS, load_program(), step(), snapshot_context(), restore_context()",
-        "slides": [4, 5],
+        "slides": [4],
         "slide_titles": [
-            "محاكي المعالج ودورة Fetch-Decode-Execute",
-            "مجموعة تعليمات Mini ISA والبرامج النموذجية",
+            "محاكي المعالج ومجموعة تعليمات Mini ISA",
         ],
     },
     {
@@ -105,10 +105,9 @@ TEAM_MEMBERS: list[dict] = [
         "contribution_pct": 14,
         "owned_files": ["02_Core_Code_and_Data/os_org_simulator/core/interrupts.py", "frontend/src/components/tabs/Tab3Interrupts.tsx"],
         "key_symbols": "InterruptController, InterruptRequest, IVT_ENTRIES, trigger(), accept_next(), finish_isr()",
-        "slides": [6, 7],
+        "slides": [5],
         "slide_titles": [
-            "نظام المقاطعات وجدول المتجهات (IVT) والأجهزة الافتراضية",
-            "الأولويات وحفظ السياق عبر Stack وتسلسل التنفيذ",
+            "نظام المقاطعات وجدول IVT والأولويات والمكدس",
         ],
     },
     {
@@ -123,10 +122,9 @@ TEAM_MEMBERS: list[dict] = [
         "contribution_pct": 14,
         "owned_files": ["02_Core_Code_and_Data/os_org_simulator/core/cache.py", "frontend/src/components/tabs/Tab4Cache.tsx"],
         "key_symbols": "CacheSimulator, CacheLine, CacheAccessResult, access(), run_trace(), compare_policies(), amat",
-        "slides": [8, 9],
+        "slides": [6],
         "slide_titles": [
-            "التسلسل الهرمي للتخزين ومحاكي الـ Cache (Write-Through)",
-            "سياستا الاستبدال (LRU مقابل FIFO) ومعادلة AMAT",
+            "الذاكرة المخبئية (LRU مقابل FIFO) ومعادلة AMAT",
         ],
     },
     {
@@ -147,10 +145,9 @@ TEAM_MEMBERS: list[dict] = [
             "frontend/src/components/tabs/Tab5Studio.tsx",
         ],
         "key_symbols": "OSSimulatorApp, ArchitectureDiagram, CPUTab, InterruptsTab, COLORS",
-        "slides": [10, 11],
+        "slides": [7],
         "slide_titles": [
-            "الواجهة الرسومية (Tkinter) والمخطط المعماري الحي",
-            "استعراض لوحتي المعالج والذاكرة والمقاطعات والأجهزة",
+            "استوديو التشغيل الحيّ وسارد الخطوات (Ch. 4)",
         ],
     },
     {
@@ -169,10 +166,9 @@ TEAM_MEMBERS: list[dict] = [
             "02_Core_Code_and_Data/os_org_simulator/generators/build_final_report.py",
         ],
         "key_symbols": "CacheTab, _draw_matplotlib_chart(), _on_export_csv(), _on_compare()",
-        "slides": [12, 13],
+        "slides": [8],
         "slide_titles": [
-            "لوحة الذاكرة المخبئية ورسوم Matplotlib وتصدير CSV",
-            "تحليل زمن الوصول (AMAT) ومؤشرات الأداء في التقرير الفني",
+            "مختبر التتبع (Trace Mode) ورسوم Recharts وCSV",
         ],
     },
     {
@@ -194,10 +190,9 @@ TEAM_MEMBERS: list[dict] = [
             "frontend/src/components/tabs/Tab7CaseStudyTests.tsx",
         ],
         "key_symbols": "TestCPU, TestInterruptController, TestCacheSimulator, TestComputerSystem",
-        "slides": [14, 15],
+        "slides": [9],
         "slide_titles": [
-            "دراسة الحالة المقارنة: LRU مقابل FIFO عبر السعات (2، 4، 8)",
-            "الاختبارات الآلية (unittest) والتحقق من جودة النظام",
+            "دراسة الحالة والاختبارات الآلية (14/14) وربط الفصول",
         ],
     },
 ]
