@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* * Obsidian Dark Glass SaaS global styles (98% dark base / 2% section accent) */
+:root {
+  color-scheme: dark;
+  --obsidian-bg: #0f1117;
+  --obsidian-card: rgba(22, 25, 34, 0.85);
+}
+
+html,
+body {
+  background-color: #0f1117;
+  color: #f4f4f5;
+  scroll-behavior: smooth;
+}
+
+.obsidian-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.24) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-card {
+  background-color: rgba(22, 25, 34, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 1rem;
+}
+
+/* * Thin dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0f1117;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* * Dark range slider styling */
+input[type="range"].glass-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+
+input[type="range"].glass-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--slider-accent, #38bdf8);
+  border: 2px solid #0f1117;
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
+}
+
+input[type="range"].glass-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--slider-accent, #38bdf8);
+  border: 2px solid #0f1117;
+  cursor: pointer;
+}
+
+/* * Safe bottom padding on mobile for FloatingDock */
+.pb-safe-dock {
+  padding-bottom: calc(5.2rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 1024px) {
+  .pb-safe-dock {
+    padding-bottom: 2.5rem;
+  }
+}
+
+.shiny-text {
+  background: linear-gradient(
+    110deg,
+    rgba(244, 244, 245, 0.85) 35%,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(244, 244, 245, 0.85) 65%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

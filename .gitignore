@@ -1,0 +1,28 @@
+# Dependencies & Build Outputs
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+
+# Python Cache & Virtual Environments
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary Browser Profile & OS Noise
+_tmp_profile/
+**/_tmp_profile/
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Office temp lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx

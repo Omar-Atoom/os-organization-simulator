@@ -1,0 +1,703 @@
+{
+  "cache_time": 1.0,
+  "ram_time": 20.0,
+  "ivt_entries": [
+    {
+      "irq": 0,
+      "device": "Timer",
+      "priority": 1,
+      "isr": "0xF0: ISR_TIMER",
+      "description": "Periodic system clock tick"
+    },
+    {
+      "irq": 1,
+      "device": "Disk I/O",
+      "priority": 2,
+      "isr": "0xF1: ISR_DISK",
+      "description": "Disk read/write completion"
+    },
+    {
+      "irq": 2,
+      "device": "Keyboard",
+      "priority": 3,
+      "isr": "0xF2: ISR_KEYBOARD",
+      "description": "User keystroke input ready"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sum 1..5 (CPU Basics)",
+      "cycles": 23,
+      "final_r0": 15,
+      "ram_addr": 20,
+      "ram_value": 15,
+      "mem_accesses": 1,
+      "hits": 0,
+      "misses": 1,
+      "hit_ratio": 0.0,
+      "amat": 21.0
+    },
+    {
+      "name": "Cache Locality Loop (High Hit Ratio)",
+      "cycles": 66,
+      "final_r0": 210,
+      "ram_addr": 20,
+      "ram_value": 210,
+      "mem_accesses": 22,
+      "hits": 18,
+      "misses": 4,
+      "hit_ratio": 81.82,
+      "amat": 4.64
+    },
+    {
+      "name": "Cache Thrashing Demo (LRU vs FIFO)",
+      "cycles": 19,
+      "final_r0": 10,
+      "ram_addr": 22,
+      "ram_value": 10,
+      "mem_accesses": 13,
+      "hits": 6,
+      "misses": 7,
+      "hit_ratio": 46.15,
+      "amat": 11.77
+    },
+    {
+      "name": "Interrupts & Priority Loop",
+      "cycles": 62,
+      "final_r0": 20,
+      "ram_addr": 25,
+      "ram_value": 20,
+      "mem_accesses": 10,
+      "hits": 9,
+      "misses": 1,
+      "hit_ratio": 90.0,
+      "amat": 3.0
+    }
+  ],
+  "traces": {
+    "trace_a": {
+      "name": "Temporal Locality Loop",
+      "trace": [
+        10,
+        11,
+        12,
+        10,
+        11,
+        12,
+        10,
+        11,
+        12,
+        10,
+        11,
+        12,
+        10,
+        11,
+        12,
+        10,
+        11,
+        12,
+        10,
+        11,
+        12,
+        20
+      ],
+      "main_caps": [
+        {
+          "capacity": 2,
+          "lru_hits": 0,
+          "lru_misses": 22,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 22,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 4,
+          "lru_hits": 18,
+          "lru_misses": 4,
+          "lru_hit_ratio": 81.82,
+          "lru_amat": 4.64,
+          "fifo_hits": 18,
+          "fifo_misses": 4,
+          "fifo_hit_ratio": 81.82,
+          "fifo_amat": 4.64
+        },
+        {
+          "capacity": 8,
+          "lru_hits": 18,
+          "lru_misses": 4,
+          "lru_hit_ratio": 81.82,
+          "lru_amat": 4.64,
+          "fifo_hits": 18,
+          "fifo_misses": 4,
+          "fifo_hit_ratio": 81.82,
+          "fifo_amat": 4.64
+        }
+      ],
+      "all_caps": [
+        {
+          "capacity": 1,
+          "lru_hits": 0,
+          "lru_misses": 22,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 22,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 2,
+          "lru_hits": 0,
+          "lru_misses": 22,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 22,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 3,
+          "lru_hits": 18,
+          "lru_misses": 4,
+          "lru_hit_ratio": 81.82,
+          "lru_amat": 4.64,
+          "fifo_hits": 18,
+          "fifo_misses": 4,
+          "fifo_hit_ratio": 81.82,
+          "fifo_amat": 4.64
+        },
+        {
+          "capacity": 4,
+          "lru_hits": 18,
+          "lru_misses": 4,
+          "lru_hit_ratio": 81.82,
+          "lru_amat": 4.64,
+          "fifo_hits": 18,
+          "fifo_misses": 4,
+          "fifo_hit_ratio": 81.82,
+          "fifo_amat": 4.64
+        },
+        {
+          "capacity": 6,
+          "lru_hits": 18,
+          "lru_misses": 4,
+          "lru_hit_ratio": 81.82,
+          "lru_amat": 4.64,
+          "fifo_hits": 18,
+          "fifo_misses": 4,
+          "fifo_hit_ratio": 81.82,
+          "fifo_amat": 4.64
+        },
+        {
+          "capacity": 8,
+          "lru_hits": 18,
+          "lru_misses": 4,
+          "lru_hit_ratio": 81.82,
+          "lru_amat": 4.64,
+          "fifo_hits": 18,
+          "fifo_misses": 4,
+          "fifo_hit_ratio": 81.82,
+          "fifo_amat": 4.64
+        }
+      ]
+    },
+    "trace_b": {
+      "name": "Thrashing Pattern (LRU vs FIFO)",
+      "trace": [
+        10,
+        11,
+        12,
+        13,
+        10,
+        11,
+        14,
+        10,
+        11,
+        15,
+        10,
+        11
+      ],
+      "main_caps": [
+        {
+          "capacity": 2,
+          "lru_hits": 0,
+          "lru_misses": 12,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 12,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 4,
+          "lru_hits": 6,
+          "lru_misses": 6,
+          "lru_hit_ratio": 50.0,
+          "lru_amat": 11.0,
+          "fifo_hits": 4,
+          "fifo_misses": 8,
+          "fifo_hit_ratio": 33.33,
+          "fifo_amat": 14.33
+        },
+        {
+          "capacity": 8,
+          "lru_hits": 6,
+          "lru_misses": 6,
+          "lru_hit_ratio": 50.0,
+          "lru_amat": 11.0,
+          "fifo_hits": 6,
+          "fifo_misses": 6,
+          "fifo_hit_ratio": 50.0,
+          "fifo_amat": 11.0
+        }
+      ],
+      "all_caps": [
+        {
+          "capacity": 1,
+          "lru_hits": 0,
+          "lru_misses": 12,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 12,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 2,
+          "lru_hits": 0,
+          "lru_misses": 12,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 12,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 3,
+          "lru_hits": 4,
+          "lru_misses": 8,
+          "lru_hit_ratio": 33.33,
+          "lru_amat": 14.33,
+          "fifo_hits": 2,
+          "fifo_misses": 10,
+          "fifo_hit_ratio": 16.67,
+          "fifo_amat": 17.67
+        },
+        {
+          "capacity": 4,
+          "lru_hits": 6,
+          "lru_misses": 6,
+          "lru_hit_ratio": 50.0,
+          "lru_amat": 11.0,
+          "fifo_hits": 4,
+          "fifo_misses": 8,
+          "fifo_hit_ratio": 33.33,
+          "fifo_amat": 14.33
+        },
+        {
+          "capacity": 6,
+          "lru_hits": 6,
+          "lru_misses": 6,
+          "lru_hit_ratio": 50.0,
+          "lru_amat": 11.0,
+          "fifo_hits": 6,
+          "fifo_misses": 6,
+          "fifo_hit_ratio": 50.0,
+          "fifo_amat": 11.0
+        },
+        {
+          "capacity": 8,
+          "lru_hits": 6,
+          "lru_misses": 6,
+          "lru_hit_ratio": 50.0,
+          "lru_amat": 11.0,
+          "fifo_hits": 6,
+          "fifo_misses": 6,
+          "fifo_hit_ratio": 50.0,
+          "fifo_amat": 11.0
+        }
+      ]
+    },
+    "trace_c": {
+      "name": "Mixed Hot-Set + Streaming",
+      "trace": [
+        10,
+        11,
+        12,
+        20,
+        10,
+        11,
+        21,
+        12,
+        10,
+        22,
+        11,
+        12,
+        23,
+        10,
+        11,
+        24,
+        12,
+        10,
+        25,
+        11,
+        12,
+        26,
+        10,
+        11,
+        27,
+        12,
+        10,
+        28,
+        11,
+        12,
+        29,
+        30
+      ],
+      "main_caps": [
+        {
+          "capacity": 2,
+          "lru_hits": 0,
+          "lru_misses": 32,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 32,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 4,
+          "lru_hits": 10,
+          "lru_misses": 22,
+          "lru_hit_ratio": 31.25,
+          "lru_amat": 14.75,
+          "fifo_hits": 9,
+          "fifo_misses": 23,
+          "fifo_hit_ratio": 28.12,
+          "fifo_amat": 15.38
+        },
+        {
+          "capacity": 8,
+          "lru_hits": 18,
+          "lru_misses": 14,
+          "lru_hit_ratio": 56.25,
+          "lru_amat": 9.75,
+          "fifo_hits": 15,
+          "fifo_misses": 17,
+          "fifo_hit_ratio": 46.88,
+          "fifo_amat": 11.62
+        }
+      ],
+      "all_caps": [
+        {
+          "capacity": 1,
+          "lru_hits": 0,
+          "lru_misses": 32,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 32,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 2,
+          "lru_hits": 0,
+          "lru_misses": 32,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 32,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 3,
+          "lru_hits": 0,
+          "lru_misses": 32,
+          "lru_hit_ratio": 0.0,
+          "lru_amat": 21.0,
+          "fifo_hits": 0,
+          "fifo_misses": 32,
+          "fifo_hit_ratio": 0.0,
+          "fifo_amat": 21.0
+        },
+        {
+          "capacity": 4,
+          "lru_hits": 10,
+          "lru_misses": 22,
+          "lru_hit_ratio": 31.25,
+          "lru_amat": 14.75,
+          "fifo_hits": 9,
+          "fifo_misses": 23,
+          "fifo_hit_ratio": 28.12,
+          "fifo_amat": 15.38
+        },
+        {
+          "capacity": 6,
+          "lru_hits": 18,
+          "lru_misses": 14,
+          "lru_hit_ratio": 56.25,
+          "lru_amat": 9.75,
+          "fifo_hits": 12,
+          "fifo_misses": 20,
+          "fifo_hit_ratio": 37.5,
+          "fifo_amat": 13.5
+        },
+        {
+          "capacity": 8,
+          "lru_hits": 18,
+          "lru_misses": 14,
+          "lru_hit_ratio": 56.25,
+          "lru_amat": 9.75,
+          "fifo_hits": 15,
+          "fifo_misses": 17,
+          "fifo_hit_ratio": 46.88,
+          "fifo_amat": 11.62
+        }
+      ]
+    }
+  },
+  "interrupt_timeline": [
+    {
+      "cycle": 1,
+      "phase": "EXECUTE",
+      "instruction": "MOV R0, 0",
+      "interrupt_event": "",
+      "pc": 1,
+      "r0": 0,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 2,
+      "phase": "EXECUTE",
+      "instruction": "MOV R1, 10",
+      "interrupt_event": "",
+      "pc": 2,
+      "r0": 0,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 3,
+      "phase": "EXECUTE",
+      "instruction": "ADD R0, 2",
+      "interrupt_event": "",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 3,
+      "active_isr": ""
+    },
+    {
+      "cycle": 4,
+      "phase": "INTERRUPT",
+      "instruction": "0xF0: ISR_TIMER",
+      "interrupt_event": "Timer IRQ (P1)",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 1,
+      "pending_count": 2,
+      "active_isr": "Timer"
+    },
+    {
+      "cycle": 5,
+      "phase": "IRET",
+      "instruction": "IRET (0xF0: ISR_TIMER)",
+      "interrupt_event": "IRET from Timer",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 2,
+      "active_isr": ""
+    },
+    {
+      "cycle": 6,
+      "phase": "INTERRUPT",
+      "instruction": "0xF1: ISR_DISK",
+      "interrupt_event": "Disk I/O IRQ (P2)",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 1,
+      "pending_count": 1,
+      "active_isr": "Disk I/O"
+    },
+    {
+      "cycle": 7,
+      "phase": "IRET",
+      "instruction": "IRET (0xF1: ISR_DISK)",
+      "interrupt_event": "IRET from Disk I/O",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 1,
+      "active_isr": ""
+    },
+    {
+      "cycle": 8,
+      "phase": "INTERRUPT",
+      "instruction": "0xF2: ISR_KEYBOARD",
+      "interrupt_event": "Keyboard IRQ (P3)",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 1,
+      "pending_count": 0,
+      "active_isr": "Keyboard"
+    },
+    {
+      "cycle": 9,
+      "phase": "IRET",
+      "instruction": "IRET (0xF2: ISR_KEYBOARD)",
+      "interrupt_event": "IRET from Keyboard",
+      "pc": 3,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 10,
+      "phase": "EXECUTE",
+      "instruction": "NOP",
+      "interrupt_event": "",
+      "pc": 4,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 11,
+      "phase": "EXECUTE",
+      "instruction": "STORE R0, [25]",
+      "interrupt_event": "",
+      "pc": 5,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 12,
+      "phase": "EXECUTE",
+      "instruction": "SUB R1, 1",
+      "interrupt_event": "",
+      "pc": 6,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 13,
+      "phase": "EXECUTE",
+      "instruction": "JZ DONE",
+      "interrupt_event": "",
+      "pc": 7,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 14,
+      "phase": "EXECUTE",
+      "instruction": "JMP LOOP",
+      "interrupt_event": "",
+      "pc": 2,
+      "r0": 2,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 15,
+      "phase": "EXECUTE",
+      "instruction": "ADD R0, 2",
+      "interrupt_event": "",
+      "pc": 3,
+      "r0": 4,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 16,
+      "phase": "EXECUTE",
+      "instruction": "NOP",
+      "interrupt_event": "",
+      "pc": 4,
+      "r0": 4,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 17,
+      "phase": "EXECUTE",
+      "instruction": "STORE R0, [25]",
+      "interrupt_event": "",
+      "pc": 5,
+      "r0": 4,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 18,
+      "phase": "EXECUTE",
+      "instruction": "SUB R1, 1",
+      "interrupt_event": "",
+      "pc": 6,
+      "r0": 4,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 19,
+      "phase": "EXECUTE",
+      "instruction": "JZ DONE",
+      "interrupt_event": "",
+      "pc": 7,
+      "r0": 4,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    },
+    {
+      "cycle": 20,
+      "phase": "EXECUTE",
+      "instruction": "JMP LOOP",
+      "interrupt_event": "",
+      "pc": 2,
+      "r0": 4,
+      "stack_depth": 0,
+      "pending_count": 0,
+      "active_isr": ""
+    }
+  ],
+  "unittest": {
+    "total_tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "charts": [
+    "C:\\Users\\omara\\OneDrive\\Desktop\\Operating Systems Project\\03_outputs\\charts\\01_hit_ratio_lru_vs_fifo.png",
+    "C:\\Users\\omara\\OneDrive\\Desktop\\Operating Systems Project\\03_outputs\\charts\\02_amat_comparison.png",
+    "C:\\Users\\omara\\OneDrive\\Desktop\\Operating Systems Project\\03_outputs\\charts\\03_capacity_sensitivity.png",
+    "C:\\Users\\omara\\OneDrive\\Desktop\\Operating Systems Project\\03_outputs\\charts\\04_interrupt_priority_timeline.png"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "folders": [
+    {
+      "name": "📦 01 - Presentation & Submission",
+      "path": "01_Presentation_and_Submission"
+    },
+    {
+      "name": "⚙️ 02 - Core Engine & Data (Python)",
+      "path": "02_Core_Code_and_Data"
+    },
+    {
+      "name": "🌐 03 - Web & Mobile App (Next.js)",
+      "path": "frontend"
+    },
+    {
+      "name": "🗂️ 04 - Course Templates Archive",
+      "path": "03_Course_Templates_Archive"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.next": true,
+      "**/__pycache__": true,
+      "**/.venv": true,
+      "**/*.pyc": true
+    },
+    "editor.fontFamily": "'JetBrains Mono', 'Cascadia Code', Consolas, monospace",
+    "editor.fontSize": 14,
+    "editor.tabSize": 2,
+    "workbench.iconTheme": "material-icon-theme"
+  },
+  "extensions": {
+    "recommendations": [
+      "PKief.material-icon-theme",
+      "aaron-bond.better-comments",
+      "oderwat.indent-rainbow",
+      "esbenp.prettier-vscode"
+    ]
+  }
+}

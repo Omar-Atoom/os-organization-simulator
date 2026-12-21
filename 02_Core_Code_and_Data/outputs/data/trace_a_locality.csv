@@ -1,0 +1,4 @@
+﻿capacity,lru_hits,lru_misses,lru_hit_ratio,lru_amat,fifo_hits,fifo_misses,fifo_hit_ratio,fifo_amat
+2,0,22,0.0,21.0,0,22,0.0,21.0
+4,18,4,81.82,4.64,18,4,81.82,4.64
+8,18,4,81.82,4.64,18,4,81.82,4.64

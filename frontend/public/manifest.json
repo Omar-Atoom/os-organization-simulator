@@ -1,0 +1,12 @@
+{
+  "name": "محاكي تنظيم أنظمة الحاسوب | OS Simulator",
+  "short_name": "OS Simulator",
+  "description": "محاكي تفاعلي لتنظيم أنظمة الحاسوب: المعالج، المقاطعات، والذاكرة المخبئية — جامعة جرش",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1117",
+  "theme_color": "#0F1117",
+  "lang": "ar",
+  "dir": "rtl",
+  "orientation": "any"
+}
